@@ -1,4 +1,5 @@
 [tools]
+just = "latest"
 # Language runtimes
 rust = "latest"
 zig = "latest"
